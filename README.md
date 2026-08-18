@@ -5,6 +5,9 @@ A propeller dynamometer for small drone props. Attach a motor, propeller, and ES
 Video of the dyno in action:
 https://youtu.be/SdyiRs9KMqo
 
+More pictures, project info:
+https://www.clay-p-mcpherson.com/projects/drone-prop-dyno/
+
 ---
 
 ## Repository structure
