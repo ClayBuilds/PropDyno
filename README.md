@@ -6,7 +6,7 @@ Video of the dyno in action:
 https://youtu.be/SdyiRs9KMqo
 
 More pictures, project info:
-https://www.clay-p-mcpherson.com/projects/drone-prop-dyno/
+https://www.clay-p-mcpherson.com/projects/underwater-propellor-testing-dyno/
 
 ---
 
